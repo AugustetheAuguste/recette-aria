@@ -1,0 +1,5 @@
+Fiche fictive n° 22
+
+Le référent du chantier Loriot Nu est Joséphine Tournemine, poste 4568.
+
+Le volume mensuel de demandes de changement d'adresse est d'environ 6777 dossiers. Les données présentées sont fictives et servent uniquement à des tests.
