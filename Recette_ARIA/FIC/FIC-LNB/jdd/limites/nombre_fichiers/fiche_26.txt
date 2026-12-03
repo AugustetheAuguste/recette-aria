@@ -1,5 +1,0 @@
-Fiche fictive n° 26
-
-La réunion de clôture du chantier Ibis Alpha est fixée au 6 février 2028 à 12 h 25.
-
-En cas d'anomalie, le dossier fait l'objet d'un second contrôle par le pôle liquidation. Les données présentées sont fictives et servent uniquement à des tests.

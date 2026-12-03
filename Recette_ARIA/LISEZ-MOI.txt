@@ -1,3 +1,0 @@
-Cahiers de recette ARIA - 27 cahiers : FIC (15, lecture de fichiers) et BC (12, bases de connaissances).
-Chaque dossier contient l'Excel du cahier et son dossier jdd\ (jeux de donnees).
-La colonne "Jeu de donnees" de l'Excel est relative a ce dossier jdd\.

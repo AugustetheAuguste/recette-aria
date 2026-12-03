@@ -1,5 +1,0 @@
-Fiche fictive n° 41
-
-Le code projet du chantier Vanneau Oméga est JD-4900.
-
-Les données présentées sont fictives et servent uniquement à des tests. Une vérification croisée des pièces justificatives est réalisée par la cellule contrôle interne.
